@@ -1,0 +1,15 @@
+services:
+  web:
+    build:
+      context: .
+    ports:
+      - 8000:8000
+    networks:
+      - aelita_network
+
+volumes:
+  postgres:
+
+networks:
+  aelita_network:
+    # external: true

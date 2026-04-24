@@ -1,0 +1,31 @@
+[project]
+name = "aelita-diplomka"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.136.0",
+    "kagglehub>=1.0.0",
+    "matplotlib>=3.10.8",
+    "mypy>=1.20.1",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "python-multipart>=0.0.26",
+    "ruff>=0.15.11",
+    "scikit-learn>=1.6.0",
+    "tensorflow>=2.21.0",
+    "uvicorn>=0.45.0",
+]
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true
+disallow_any_generics = false
+disallow_subclassing_any = false
+pretty = true
+show_error_codes = true
+implicit_reexport = true
+warn_unused_ignores = false
+warn_return_any = false
+namespace_packages = true
